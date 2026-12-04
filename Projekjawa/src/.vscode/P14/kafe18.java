@@ -13,8 +13,7 @@ public class kafe18 {
     }
     public static void main(String[] args) {
         Menu();
-    }
-    static int jumlahMenu() { 
-        return 6; 
+        Menu();
+        Menu();
     }
 }
