@@ -1,5 +1,8 @@
+import java.util.Scanner;
+
 public class kafe18 {
     public static void Menu(String namaPelanggan, boolean isMember, int jamKunjung){
+        System.out.println();
         System.out.println("Selamat Datang " + namaPelanggan + "!");
 
         if (isMember) {
@@ -20,7 +23,21 @@ public class kafe18 {
         System.out.println("Silakan pilih menu yang anda inginkan!");
     }
     public static void main(String[] args) {
-        Menu("Andi", true, 15);
-        
+        int jam;
+        boolean member;
+        String nama;
+
+        Scanner sc = new  Scanner(System.in);
+
+        System.out.print("Masukkan nama anda : ");
+        nama = sc.nextLine();
+
+        System.out.print("Apakah anda member? (true/false) : ");
+        member = sc.nextBoolean();
+
+        System.out.print("Jam berapa jam kunjung anda?");
+        jam = sc.nextInt();
+
+        Menu(nama, member, jam);
     }
 }
