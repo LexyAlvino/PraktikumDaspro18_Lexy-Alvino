@@ -9,39 +9,39 @@ public class Pengunjung_18 {
         String namaToko, lanjut;  
 
         do {
-            // System.out.print("Nama toko : ");
-            // namaToko = sc.nextLine();
-            // jumlahToko++;
-            // i=1;
-            // jumlahTokoBerkembang=0;
-            // jumlahTokoTidakBerkembang=0;
+            System.out.print("Nama toko : ");
+            namaToko = sc.nextLine();
+            jumlahToko++;
+            i=1;
+            jumlahTokoBerkembang=0;
+            jumlahTokoTidakBerkembang=0;
 
-            // do {
-            //     System.out.print("Pengunjung hari ke-" + i + " : ");
-            //     jumlahPengunjung = sc.nextInt();
-            //     if (jumlahPengunjung < 0) {
-            //         System.out.println("Data tidak valid, ulangi!");
-            //         i--;
-            //         continue;
-            //     }
-            //     if (jumlahPengunjung > berkembang) {
-            //         berkembang = jumlahPengunjung;
-            //         jumlahBerkembang++;
-            //         jumlahTokoBerkembang++;
-            //     }
-            //     if (jumlahPengunjung < tidakBerkembang) {
-            //         tidakBerkembang = jumlahPengunjung;
-            //         jumlahTidakBerkembang++;
-            //         jumlahTokoTidakBerkembang++;
-            //     }
-            //     i++;
-            // } while (i<6);
-            //     System.out.println("Hari naik : " + (jumlahBerkembang-1));
-            //     if (jumlahBerkembang >= 4) {
-            //         System.out.println("Status : Berkembang");
-            //     } else{
-            //         System.out.println("Status : Tidak Berkembang");
-            //     }
+            do {
+                System.out.print("Pengunjung hari ke-" + i + " : ");
+                jumlahPengunjung = sc.nextInt();
+                if (jumlahPengunjung < 0) {
+                    System.out.println("Data tidak valid, ulangi!");
+                    i--;
+                    continue;
+                }
+                if (jumlahPengunjung > berkembang) {
+                    berkembang = jumlahPengunjung;
+                    jumlahBerkembang++;
+                    jumlahTokoBerkembang++;
+                }
+                if (jumlahPengunjung < tidakBerkembang) {
+                    tidakBerkembang = jumlahPengunjung;
+                    jumlahTidakBerkembang++;
+                    jumlahTokoTidakBerkembang++;
+                }
+                i++;
+            } while (i<6);
+                System.out.println("Hari naik : " + (jumlahBerkembang-1));
+                if (jumlahBerkembang >= 4) {
+                    System.out.println("Status : Berkembang");
+                } else{
+                    System.out.println("Status : Tidak Berkembang");
+                }
             System.out.print("Tambah toko (y/t) ? ");
                 lanjut = sc2.nextLine();
            
