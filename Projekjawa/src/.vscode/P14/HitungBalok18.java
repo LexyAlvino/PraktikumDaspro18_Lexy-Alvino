@@ -25,7 +25,7 @@ public class HitungBalok18 {
     // }
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int p,l,t,L,vol;
+        int p,l,t,L,vol, LP;
 
         System.out.println("Masukkan panjang : ");
         p = sc.nextInt();
@@ -41,6 +41,9 @@ public class HitungBalok18 {
 
         vol = hitungVolume(t, p, l);
         System.out.println("Volume balok adalah " + vol);
+
+        LP = hitungLuasPermukaanBalok(p, l, t);
+        System.out.println("Luas Permukaannya : " + LP); 
     }
     static int hitungLuas(int pjg, int lb){
         int Luas = pjg * lb;
@@ -49,5 +52,10 @@ public class HitungBalok18 {
     static int hitungVolume(int tinggi, int a, int b){
         int volume = hitungLuas(a,b) * tinggi;
         return volume;
+    }
+    static int hitungLuasPermukaanBalok(int p, int l, int t) {
+        int LP;
+        LP = 2 *(hitungLuas(p, l) + hitungLuas(p, t) + hitungLuas(l, t));
+        return LP;
     }
 }
