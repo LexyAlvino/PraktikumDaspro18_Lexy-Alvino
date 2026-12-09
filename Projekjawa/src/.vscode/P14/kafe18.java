@@ -26,7 +26,7 @@ public class kafe18 {
         
     }
     public static void main(String[] args) {
-        int jam;
+        int jam, totalBayar = 0;
         boolean member;
         String nama;
 
@@ -42,15 +42,26 @@ public class kafe18 {
         jam = sc.nextInt(); 
 
         Menu(nama, member, jam);
-         System.out.print("\nMasukkan nomor menu yang ingin dipesan : ");
+       while (true) {
+        System.out.print("\nMasukkan nomor menu yang ingin dipesan : ");
         int pilihanMenu = sc.nextInt();
+        if (pilihanMenu == 0) {
+                break;
+            }
+            else if (pilihanMenu < 1 || pilihanMenu > 6) {
+                System.out.println("Menu tidak tersedia");
+                continue;
+            }
         System.out.print("Masukkan jumlah item yang ingin dipesan : ");
         int banyakItem = sc.nextInt();
+        
+            totalBayar += hitungTotalharga18(pilihanMenu, banyakItem);
+        }
 
-        int totalBayar = hitungTotalharga18(pilihanMenu, banyakItem);
-
-        System.out.println("Total harga untuk pesanan anda : Rp. " + totalBayar);
+        System.out.println("\nTotal harga untuk pesanan anda : Rp. " + totalBayar);
+        sc.close();
     }
+    
     public static int hitungTotalharga18(int pilihanMenu, int banyakItem){
         int[] hargaItems = {15000,20000, 2200, 12000, 10000, 18000};
 
