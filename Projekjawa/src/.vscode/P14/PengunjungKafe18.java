@@ -1,10 +1,10 @@
 import java.lang.module.ModuleDescriptor.Builder;
 
 public class PengunjungKafe18 {
-    static void daftarPengunjung(String... namaPengunjung){
-        System.out.println("Daftar pengunjung");
-        for (int i = 0; i < namaPengunjung.length; i++) {
-            System.out.println("- " + namaPengunjung[i]);
+    static void daftarPengunjung(String... namaPengunjung) {
+        System.out.println("Daftar Nama Pengunjung:");
+        for (String nama : namaPengunjung) {
+            System.out.println("- " + nama);
         }
     }
     public static void main(String[] args) {
@@ -12,6 +12,6 @@ public class PengunjungKafe18 {
         daftarPengunjung(tamu);
         daftarPengunjung("Adi");
         daftarPengunjung("Doni", "Eti","Galih") ; 
-        
+
     }
 }
