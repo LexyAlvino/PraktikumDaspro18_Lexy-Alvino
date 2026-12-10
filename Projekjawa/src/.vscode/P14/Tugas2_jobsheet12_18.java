@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class BankSampah28 {
+public class Tugas2_jobsheet12_18 {
     
     static double[] inputSetoran(int n) {
         Scanner sc = new Scanner(System.in);
